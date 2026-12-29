@@ -85,6 +85,10 @@ python3 -m unittest discover tests
 
 This project is not affiliated with Spotify or OBS.
 
+## AI disclosure
+
+Claude, an AI assistant made by Anthropic, was used as a tool to assist in developing this project.
+
 ## Licence
 
 [MIT](LICENSE)

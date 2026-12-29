@@ -1,0 +1,10 @@
+[Unit]
+Description=Now-playing card for OBS (Spotify)
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/now-playing/now-playing.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
